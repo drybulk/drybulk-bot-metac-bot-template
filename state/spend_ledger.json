@@ -13,28 +13,28 @@
         "updated_at": "2026-11-21T21:15:52+00:00"
       },
       "2026-11-23": {
-        "questions": 26,
-        "spend_usd": 14.095427,
+        "questions": 27,
+        "spend_usd": 15.114003,
         "tiers": {
           "full": {
-            "cost_usd": 14.095427,
-            "n": 26
+            "cost_usd": 15.114003,
+            "n": 27
           }
         },
-        "updated_at": "2026-11-29T06:09:09+00:00"
+        "updated_at": "2026-11-29T15:08:54+00:00"
       }
     },
     "openai": {
       "2026-11-05": {
-        "questions": 35,
-        "spend_usd": 10.54792,
+        "questions": 36,
+        "spend_usd": 10.891948,
         "tiers": {
           "full": {
-            "cost_usd": 10.54792,
-            "n": 35
+            "cost_usd": 10.891948,
+            "n": 36
           }
         },
-        "updated_at": "2026-11-29T06:09:09+00:00"
+        "updated_at": "2026-11-29T15:08:54+00:00"
       }
     }
   },
